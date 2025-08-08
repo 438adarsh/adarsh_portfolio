@@ -1,0 +1,42 @@
+/* App.css */
+/* App.css */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #f5f7fb;
+  background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+  background-size: 400px;
+  background-attachment: fixed;
+  background-repeat: repeat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Optional: Ensure App component also takes full height */
+.App {
+  min-height: 100%;
+}
+
+
+.section-card {
+  background-color: #f9f9f9;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 20px;
+  max-width: 900px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.section-content {
+  font-size: 1rem;
+  color: #555;
+}
