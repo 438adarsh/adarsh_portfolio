@@ -1,6 +1,8 @@
 
 # Adarsh's Portfolio
 
+Live portfolio: https://438adarsh.github.io/adarsh_portfolio/
+
 This is a personal portfolio website built using **React**, styled with **Tailwind CSS**, and hosted on **GitHub Pages**.
 
 ## ✨ Features
