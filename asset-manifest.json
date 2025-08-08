@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/adarsh_portfolio/static/css/main.0c025f29.css",
+    "main.js": "/adarsh_portfolio/static/js/main.20e3c821.js",
+    "static/js/453.bb257cf5.chunk.js": "/adarsh_portfolio/static/js/453.bb257cf5.chunk.js",
+    "static/media/Adarsh_Kumar_Dubey_Resume.pdf": "/adarsh_portfolio/static/media/Adarsh_Kumar_Dubey_Resume.a1cd67efa2ac35b1945d.pdf",
+    "static/media/Adarsh_Kumar_Dubey_Photo.jpg": "/adarsh_portfolio/static/media/Adarsh_Kumar_Dubey_Photo.e1b9dbbf6e6ef9242c8c.jpg",
+    "static/media/book.png": "/adarsh_portfolio/static/media/book.0420ae430b803a32c888.png",
+    "static/media/ambedkar_campus_logo.png": "/adarsh_portfolio/static/media/ambedkar_campus_logo.2cc718f06f6cafb8f262.png",
+    "index.html": "/adarsh_portfolio/index.html",
+    "main.0c025f29.css.map": "/adarsh_portfolio/static/css/main.0c025f29.css.map",
+    "main.20e3c821.js.map": "/adarsh_portfolio/static/js/main.20e3c821.js.map",
+    "453.bb257cf5.chunk.js.map": "/adarsh_portfolio/static/js/453.bb257cf5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c025f29.css",
+    "static/js/main.20e3c821.js"
+  ]
+}
